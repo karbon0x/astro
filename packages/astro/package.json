@@ -59,7 +59,7 @@
     "esbuild": "^0.10.1",
     "estree-util-value-to-estree": "^1.2.0",
     "estree-walker": "^3.0.0",
-    "fast-xml-parser": "^3.19.0",
+    "fast-xml-parser": "^5.9.3",
     "fdir": "^5.0.0",
     "find-up": "^5.0.0",
     "gray-matter": "^4.0.2",
