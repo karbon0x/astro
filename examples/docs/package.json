@@ -7,7 +7,7 @@
     "build": "astro build"
   },
   "devDependencies": {
-    "astro": "^0.12.9"
+    "astro": "^7.0.0"
   },
   "snowpack": {
     "workspaceRoot": "../.."
